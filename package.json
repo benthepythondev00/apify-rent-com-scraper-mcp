@@ -1,0 +1,36 @@
+{
+  "name": "apify-rent-com-scraper-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT-licensed Node.js and Python MCP stdio wrapper for Rent.com Scraper - Apartment & Rental Listings on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apify-rent-com-scraper-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "rent-com",
+    "rent-com-scraper",
+    "apartments",
+    "rentals",
+    "real-estate",
+    "value-score",
+    "apify",
+    "claude",
+    "cursor"
+  ],
+  "author": "benthepythondev00",
+  "homepage": "https://apify.com/benthepythondev/rent-com-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/apify-rent-com-scraper-mcp.git"
+  }
+}
